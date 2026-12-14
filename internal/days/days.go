@@ -6,6 +6,7 @@ import (
 	"path/filepath"
 
 	"github.com/exilesprx/aoc2026/internal/aoc"
+	"github.com/exilesprx/aoc2026/internal/day1"
 )
 
 type Solution struct {
@@ -18,7 +19,9 @@ func (s Solution) Solve() (int, error) {
 }
 
 func solutions() map[int]Solution {
-	return map[int]Solution{}
+	return map[int]Solution{
+		1: {solve: day1.Solve, day: 1},
+	}
 }
 
 func dayPath(day int) string {
