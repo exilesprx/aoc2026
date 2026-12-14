@@ -9,7 +9,7 @@ func TestSolve(t *testing.T) {
 	if err != nil {
 		t.Fatalf("Solve returned an error: %v", err)
 	}
-	if result != 186276 {
-		t.Errorf("Expected 186276, but got %v", result)
+	if result != 193050 {
+		t.Errorf("Expected 193050, but got %v", result)
 	}
 }

@@ -29,7 +29,7 @@ func Solve(f string) (int, error) {
 	}
 
 	sorted := slices.SortedFunc(maps.Keys(list), func(a int, b int) int {
-		return cmp.Compare(list[b], list[a])
+		return cmp.Compare(list[a], list[b])
 	})
 	result := sorted[0] * sorted[1] * sorted[2]
 
