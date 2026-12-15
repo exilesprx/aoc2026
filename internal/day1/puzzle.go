@@ -2,21 +2,22 @@
 package day1
 
 import (
+	"bufio"
 	"cmp"
 	"fmt"
 	"maps"
+	"os"
 	"slices"
 	"strconv"
-
-	"github.com/exilesprx/aoc2026/internal/utils"
 )
 
 func Solve(f string) (int, error) {
-	lines, err := utils.ReadLines(f)
+	file, err := os.Open(f)
 	if err != nil {
-		return 0, fmt.Errorf("failed to read lines from file %s: %v", f, err)
+		return 0, fmt.Errorf("could not open file %s", f)
 	}
-	defer func() { _ = lines.Close() }()
+	defer func() { _ = file.Close() }()
+	lines := bufio.NewScanner(file)
 
 	list := map[int]int{}
 	for lines.Scan() {
